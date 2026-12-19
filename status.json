@@ -1,0 +1,38 @@
+{
+ "status": "working normally",
+ "test_sites_with_trouble": 0,
+ "test_sites_reporting": 43,
+ "storm_level_kp": null,
+ "as_of_utc": "2026-12-19T10:45Z",
+ "url": "https://acpatrick.github.io/heliograph/",
+ "about": "Heliograph: RTK GPS reliability from NOAA reference stations. Free information, not a guarantee.",
+ "health": {
+  "run_utc": "2026-12-19T12:01Z",
+  "data_hour_utc": "2026-12-19T10:00Z",
+  "pairs_total": 45,
+  "pairs_scored": 44,
+  "pairs_by_status": {
+   "no data": 1,
+   "ok": 43,
+   "station?": 1
+  },
+  "chance_model": "par turbulence + GloTEC + NPS",
+  "turbulence_stations": 319,
+  "record_24h": {
+   "from_utc": "2026-12-18T06:00Z",
+   "to_utc": "2026-12-19T06:00Z",
+   "hours_present": 24,
+   "pair_hours": 1080,
+   "blank_share": 0.026
+  }
+ },
+ "gps_satellites": {
+  "out_now": [],
+  "planned_48h": [],
+  "back_24h": [],
+  "advisory_date": "2026-12-19",
+  "source": "NAVCEN",
+  "newest_nanu": "2026106",
+  "checked_utc": "2026-12-19T12:01Z"
+ }
+}
